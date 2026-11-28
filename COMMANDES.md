@@ -113,21 +113,3 @@ Erreur relevée dans les logs de la step 2 de `job-3` : `lss: command not found`
 | `git commit -m "fix"` | Commit de la correction. |
 | `git push` | Envoie le commit ; exécution #4 entièrement verte. |
 | `git log --oneline` | Affiche l'historique : `init`, `ci: add job-1`, `ci: add job-2, job-3 and job-4`, `test: break job-3`, `fix`. |
-
----
-
-## Bonus : Pull Request et déclenchement manuel
-
-| Commande | Rôle |
-|---|---|
-| `git checkout -b feature/message` | Crée et bascule sur la branche `feature/message`. |
-| `nano server.js` | Modifie le message affiché par le serveur. |
-| `git add server.js` | Ajoute le fichier modifié à l'index. |
-| `git commit -m "feat: change message"` | Commit de la modification. |
-| `git push -u origin feature/message` | Envoie la branche sur GitHub. |
-| *(sur GitHub)* Pull Request vers `main` | Déclenche le pipeline sur l'événement `pull_request`. |
-| `git checkout main` | Revient sur la branche `main`. |
-| `nano .github/workflows/cicd.yml` | Ajoute `workflow_dispatch:` dans `on:` pour lancer le pipeline manuellement. |
-| `git add .github/workflows/cicd.yml` | Ajoute le workflow modifié à l'index. |
-| `git push` | Envoie le commit ; le bouton **Run workflow** apparaît dans l'onglet Actions. |
-
