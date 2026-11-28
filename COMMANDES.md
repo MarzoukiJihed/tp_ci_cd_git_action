@@ -131,13 +131,3 @@ Erreur relevée dans les logs de la step 2 de `job-3` : `lss: command not found`
 | `git add .github/workflows/cicd.yml` | Ajoute le workflow modifié à l'index. |
 | `git push` | Envoie le commit ; le bouton **Run workflow** apparaît dans l'onglet Actions. |
 
----
-
-## Partie 7 : Livrables
-
-| Commande | Rôle |
-|---|---|
-| `nano COMMANDES.md` | Crée ce fichier (commandes et rôles). |
-| `nano README.md` | Rédige les réponses aux 4 questions de synthèse. |
-| `git add COMMANDES.md README.md` | Ajoute les deux fichiers à l'index. |
-| `git push` | Envoie les livrables sur GitHub. |
